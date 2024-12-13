@@ -1,9 +1,18 @@
 [package]
 name = "hello-ratatui"
-description = "Tutorial walkthrough Project from Ratatui Book."
+description = "Tutorials walkthrough Projects from Ratatui Book."
 version = "0.1.0"
 edition = "2021"
 
 [dependencies]
 crossterm = "0.28.1"
 ratatui = "0.29.0"
+
+[[bin]]
+name = "hello"
+path = "./src/bin/hello.rs"
+
+[[bin]]
+name = "counter"
+path = "./src/bin/counter.rs"
+
